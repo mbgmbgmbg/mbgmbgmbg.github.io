@@ -95,6 +95,9 @@ jobs:
           print('健康状态已更新:', new)
           PY
 
+      - name: GitHub Pages 封面图片地址适配
+        run: python scripts/github_pages_covers.py
+
       - name: 检查是否有变更
         id: verify
         run: |
